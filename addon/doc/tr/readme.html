@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>NetOkur</title>
+</head>
+<body>
+<h1>NetOkur</h1>
+<p>NetOkur, NetOkur seslerini ve eski GVZ ile GVZ Plus seslerini NVDA'da kullanmanızı sağlar. Ses motoru NVDA'nın içinde çalışır. Bilgisayara ve kayıt defterine hiçbir şey kurulmaz. Taşınabilir NVDA'da da çalışır.</p>
+
+<h2>Başlarken</h2>
+<ol>
+<li>Bu eklentiyi kurun ve NVDA'yı yeniden başlatın.</li>
+<li>Hiç ses kurulu değilse NVDA açıldıktan kısa bir süre sonra sesleri şimdi kurmak isteyip istemediğiniz bir kez sorulur. Evet derseniz ses yöneticisi açılır; istediğiniz sesleri seçip indirir ve kurarsınız. NetOkur motoru ilk sesle birlikte kendiliğinden iner. Hayır derseniz sesleri sonra NVDA menüsündeki NetOkur menüsünden, Ses yöneticisiyle kurabilirsiniz. Sesler: NetOkur Gül, NetOkur Gül HD Premium, NetOkur Sinan, NetOkur Levent, NetOkur Ersin; GVZ Levent, GVZ Ersin, GVZ Berna, GVZ Gül, GVZ Sinan; GVZ Gül Plus, GVZ Ersin Plus, GVZ Levent Plus.</li>
+<li>Sesler kurulunca NVDA'nın kurduğunuz ilk sesle konuşmasını isteyip istemediğiniz sorulur. Evet derseniz NVDA yeniden başlatılmadan o sesle konuşur. Sentezleyiciyi sonra NVDA menüsünde Tercihler, Ayarlar, Konuşma bölümünden de NetOkur olarak seçebilirsiniz.</li>
+<li>Kurulu sesler arasında aynı bölümdeki Ses kutusundan geçersiniz.</li>
+</ol>
+<p>Hız, perde ve ses düzeyi NVDA'nın kendi konuşma ayarlarıdır.</p>
+
+<h2>GVZ ve GVZ Plus sesleri</h2>
+<p>GVZ sesleri, NetOkur'dan önceki GVZ döneminin sesleridir. Her biri kendi özgün kaydıyla konuşur. Bu sesler için GVZ motoru yeniden yazıldı ve NetOkur motoruyla birlikte gelir; böylece okuyuşları ve tonlamaları o yıllardaki gibidir.</p>
+<p>Seslerin üç grubu vardır:</p>
+<ul>
+<li>NetOkur sesleri: NetOkur Gül, NetOkur Gül HD Premium, NetOkur Sinan, NetOkur Levent ve NetOkur Ersin.</li>
+<li>GVZ sesleri: GVZ Levent, GVZ Ersin, GVZ Berna ve GVZ Gül. GVZ döneminin ilk sesleridir.</li>
+<li>GVZ Plus sesleri: GVZ Gül Plus, GVZ Ersin Plus ve GVZ Levent Plus. GVZ Plus paketinde bu sesler düzeltilip yeniden kaydedildi. GVZ Sinan da bu dönemde verildi.</li>
+</ul>
+<p>Her ses ayrı indirilir; bir sesi kurmak ya da kaldırmak öbür sesleri etkilemez. Dosya Okur'da ve Dinle'de de seçilebilirler; seviye, tiz, bas, yankı, ek hız ve kendi sözlüğünüz bu seslere de uygulanır.</p>
+
+<h2>Ses yöneticisi ve güncellemeler</h2>
+<p>NetOkur menüsündeki Ses yöneticisi, bütün NetOkur ve GVZ seslerini boyutlarıyla listeler. Kurulu olan ve yeni sürümü bulunan sesler listede belirtilir. İstediğiniz sesleri boşluk tuşuyla seçip indir ve kur düğmesine basın. Düğme kaç ses seçtiğinizi ve toplam boyutu söyler; NetOkur motoru henüz kurulu değilse ya da yeni sürümü varsa o da toplama eklenir. Sesler sırayla indirilir, doğrulanır ve kurulur; indirme ilerlemesi yüzde onluk adımlarla söylenir. İptal indirmeyi hemen durdurur. Yönetici izni gerekmez, NVDA'yı yeniden başlatmak da gerekmez.</p>
+<p>Kaldır düğmesi, seçtiğiniz seslerden kurulu olanları kaldırır. Önce hangi seslerin kaldırılacağı söylenir ve onayınız istenir; hiç NetOkur sesi kalmayacaksa bu ayrıca belirtilir. Sesler hemen kaldırılır.</p>
+<p>Bu eklentinin yeni sürümleri NVDA'nın eklenti mağazasından gelir. NetOkur motorunun ve kurulu seslerin yeni sürümlerine ise Ses yöneticisi bakar: Ses yöneticisi penceresindeki "Açılışta güncellemeleri denetle" işaretliyken (ilk kurulumda işaretlidir) NVDA açılırken günde bir kez bakılır. Yalnızca yeni sürüm varsa boyutlarıyla birlikte haber verilir; onaylarsanız indirilip kurulur. NetOkur motorunun yeni sürümü NVDA yeniden başlatılınca kullanılır; bu size sorulur. Bu sırada sizinle ilgili hiçbir bilgi gönderilmez.</p>
+<p>Hiç ses kurulu değilken NetOkur menüsünde yalnızca Ses yöneticisi, Yardım ve Hakkında bulunur; öbür pencereler bir ses olmadan işe yaramaz.</p>
+<p>NetOkur motoru ve sesler NVDA kullanıcı ayarları klasöründe, <code>NetOkur</code> klasöründe durur. İndirilen dosyalar geçici klasörde (<code>%TEMP%\NetOkur-NVDA</code>) durur ve kurulunca silinir.</p>
+
+<h2>NetOkur ayarları</h2>
+<p>NVDA menüsünde, Araçlar ile Yardım arasındaki NetOkur alt menüsünden Ayarlar'ı seçin. Pencerede Sesler, Konuşma ve Yedek sekmeleri vardır; aralarında Ctrl+Sekme ile geçersiniz. Değişiklikler hemen duyulur. Tamam değişiklikleri saklar, İptal ya da Escape kaydedilmiş ayarlara döndürür.</p>
+<h3>Sesler sekmesi</h3>
+<ul>
+<li>Kurulu NetOkur sesleri: ayarlayacağınız sesi seçin. NVDA'nın kullandığı ses değişmez.</li>
+<li>Bu ses NetOkur motor sözlüklerini de kullansın: yalnızca bir GVZ sesi seçiliyken görünür. İşaretlerseniz GVZ sesi kendi sözlüğünün yanında motor sözlüğünü de kullanır. Varsayılan olarak kapalıdır; GVZ kendi özgün sözlüğüyle konuşur.</li>
+<li>Bu seste geliştirilmiş hız ayarını kullan: kayıtlı konuşmadan yapılmış GVZ seslerinde görünür (Levent ve Levent Plus'ta yoktur). Açıkken hız sonuna kadar artar, yavaşlatma da çalışır. Varsayılan olarak açıktır.</li>
+<li>Seviye: seçili sesin yüksekliği (20 sesin kendisi).</li>
+<li>Bu sese özel tiz, bas ve yankı kullan: işaretlerseniz bu ses Konuşma sekmesindeki ton yerine kendi tonuyla konuşur.</li>
+<li>Bütün seslerin yüksekliğini eşitle: sesler ölçülür ve hepsi aynı yükseklikte konuşur. Ölçüm biraz sürebilir.</li>
+<li>Deneme metni ve Dinle: yazdığınız metni seçili sesle okur.</li>
+</ul>
+<h3>Konuşma sekmesi</h3>
+<ul>
+<li>Konuşma sonundaki sessizliği kırp: sözler birbirini daha çabuk izler.</li>
+<li>Cümle arasındaki uzun duraklamaları kısalt: uzun beklemeleri kısaltır.</li>
+<li>Ek hız: NVDA'nın en yüksek hızı yetmezse sesi daha da hızlandırır (100 kapalı).</li>
+<li>Karakter açıklaması bekleme süresi: NVDA'nın konuşma ayarlarında "İmleç hareket ettiğinde imlecin üzerinde bulunan karakteri gecikmeli olarak açıkla" seçeneği işaretliyken, imleç bir harfin üzerinde durduğunda harfin açıklaması (a için "Adana" gibi) bu kadar bekledikten sonra okunur. NVDA'nın kendi süresi 1000 milisaniyedir (1 saniye); 0 ile 3000 arasında seçebilirsiniz. 0 seçerseniz harfin adı söylenmez, yalnızca açıklaması okunur (a yerine "Adana"); açıklaması olmayan karakterler, örneğin noktalama işaretleri, yine kendi adıyla okunur. Yalnızca NetOkur sesleri konuşurken geçerlidir.</li>
+<li>Tiz, Bas ve Yankı: sesin tonunu ayarlar.</li>
+<li>Hazır ayar: hazır bir ton seçer. Kendi tonunuzu ad vererek saklayabilir, sonra çıkarabilirsiniz.</li>
+<li>Ses sınırlayıcı: ani yükselmeleri yumuşatır.</li>
+<li>Varsayılanlara dön: bu sekmedeki ayarları ilk hâline getirir.</li>
+</ul>
+<h3>Yedek sekmesi</h3>
+<ul>
+<li>Tam yedek al: ses ve konuşma ayarlarınızı, Dosya Okur'un varsayılan ayarlarını, hazır ayarlarınızı, telaffuz sözlüğünüzü, motor sözlüğündeki ve GVZ sözlüğündeki değişikliklerinizi ve Dinle'de kaldığınız yerlerle yer imlerinizi tek bir zip dosyasına kaydeder.</li>
+<li>Yedekten geri yükle: seçtiğiniz yedeği şu anki ayarlarınızın yerine koyar. Önce onayınız sorulur.</li>
+</ul>
+
+<h2>Dosya Okur</h2>
+<p>NetOkur alt menüsünden Dosya Okur'u seçin. Bir belgeyi seçtiğiniz sesle MP3 dosyasına okur; telefonunuzda ya da müzik çalarınızda sesli kitap olarak dinleyebilirsiniz. TXT, DOC, DOCX, RTF, EPUB ve PDF belgeleri, resimler (JPG, PNG, TIF, BMP) ve panodaki metin okunabilir.</p>
+<p>Taranmış PDF sayfaları ve resimler Windows'un kendi Türkçe metin tanımasıyla (OCR) okunur; tanıma hataları olabilir. Bunun için Windows'ta Türkçe optik karakter tanıma özelliği yüklü olmalıdır: Ayarlar, Saat ve dil, Dil ve bölge bölümünde Türkçe'nin Dil seçeneklerinden yüklenir. Belge açılınca kaç sayfanın metninin tanındığı söylenir. PDF dosyalarını eklentiyle gelen PDFium kitaplığı okur; DOC dosyalarını Windows'un kendi belge filtresi okur.</p>
+<ul>
+<li>Dosya seç ve Panodaki metni al: okunacak metni seçer. Belge açılınca kaç sayfa ya da bölüm, kaç karakter olduğu ve normal hızda ne kadar süreceği söylenir. Birden çok belge de seçebilirsiniz: hepsi aynı ayarlarla, sırayla ve her biri kendi adıyla okunur.</li>
+<li>Okuyacak ses, hız, ek hız, ses düzeyi, perde, tiz, bas ve yankı: yalnızca Dosya Okur içindir, NVDA'nın konuşmasını değiştirmez. Hazır ayarlar Ayarlar penceresindekilerle aynıdır.</li>
+<li>Cümle arası ve paragraf arası duraklama: dinlerken soluk almak için.</li>
+<li>MP3 kalitesi: 64 kbps konuşma için yeterlidir; dosyalar küçük kalır.</li>
+<li>Bölme: tek dosya, süreye göre (örneğin her 60 dakikada bir) ya da sayfa veya bölüm sayısına göre. Bölme yeri, dosyanın paragraf sonunda, cümle sonunda ya da tam süresinde bitmesini seçer. EPUB bölümlere bölünürse dosyalar bölüm adlarıyla adlandırılır.</li>
+<li>Müzik çalarlar için etiket: kitap adı, okuyan ses ve sıra numarası dosyalara yazılır; kitap telefonda kendi adıyla ve sırayla görünür.</li>
+<li>Dinle: seçtiğiniz ayarlarla belgenin başından bir örnek okur.</li>
+<li>Kayıt klasörü: MP3 dosyalarının yazılacağı klasör. Siz bir klasör seçmedikçe MP3 dosyası belgenin bulunduğu klasöre yazılır; birden çok belgede her biri kendi klasörüne. Panodaki metin, klasör seçilmediyse Belgeler klasörüne yazılır. Klasörü Klasöre gözat ile seçebilir ya da kutuya yazabilirsiniz; kutuyu boşaltırsanız yeniden belgenin klasörü kullanılır. Seçtiğiniz klasörü her zaman kullanmak isterseniz Bu ayarları varsayılan yap'a basın.</li>
+<li>PDF'lerde her sayfada tekrar eden başlığı ve sayfa numarasını atla: kitabın adı, bölüm adı ve sayfa numarası her sayfada yeniden okunmaz. Seçim hemen kaydedilir; açık bir PDF yeniden okunur.</li>
+<li>Okuma bitince: Hiçbir şey yapma, Bilgisayarı uyku moduna al ya da Bilgisayarı kapat. Okuma bitince bir dakikalık geri sayım başlar; vazgeçmek için İptal'e basın (Enter, Boşluk ya da Escape de olur). Son on saniye yeniden söylenir. Okuma iptal edilirse bir şey yapılmaz. Seçim yalnızca o okuma içindir; sonra Hiçbir şey yapma'ya döner.</li>
+<li>Bu ayarları varsayılan yap: Dosya Okur bir dahaki açılışta bu ayarlarla gelir.</li>
+</ul>
+<p>Okuma arka planda yapılır; bu sırada NVDA normal konuşmaya devam eder. Pencereyi kapatabilirsiniz, okuma sürer; Dosya Okur'u yeniden açınca ilerlemeyi görürsünüz, okuma bitince NVDA haber verir. İlerleme, pencere öndeyken her yüzde onda bir söylenir.</p>
+<p>Okuma iptal edilirse, bir hata olursa ya da bilgisayar kapanırsa yarım kalan yer saklanır. Belgeyi yeniden açtığınızda kaldığı yerden sürdürmek isteyip istemediğiniz sorulur; en çok son on beş dakikalık kısım yeniden okunur. Bu bilgi eklentinin <code>veri\yarim</code> klasöründe durur ve okuma bitince silinir. MP3 dosyaları yalnızca sizin seçtiğiniz kayıt klasörüne yazılır.</p>
+
+<h2>Dinle</h2>
+<p>NetOkur alt menüsünden Dinle'yi seçin. Bir belgeyi MP3'e çevirmeden, cümle cümle dinlersiniz. Dosya Okur'un okuyabildiği bütün belgeler burada da açılır. Okuma, Dosya Okur'daki ses, ses düzeyi, perde, ton ve duraklamalarla yapılır; dinleme hızı Dinle'nin kendisidir. Okuma ayrı bir sesle yapıldığı için NVDA'nın konuşması onu kesmez.</p>
+<ul>
+<li>Belge seç ve Panodaki metni dinle: dinlenecek metni seçer. Panodaki metin hemen okunmaya başlar.</li>
+<li>Okuma alanı: okunan cümleyi gösterir. Tuşlar bu alandayken çalışır.</li>
+<li>Oku, Konumu söyle, Yer imleri: okuma alanındaki tuşların düğme hâlleri.</li>
+<li>Dinleme hızı: -10 ile 10 arası; hemen kaydedilir.</li>
+<li>Uyku zamanlayıcısı ve Süre dolunca: 10 ile 120 dakika arasında bir süre ya da "Bu sayfanın sonunda" seçerseniz okuma o zaman durur; isterseniz ardından bilgisayar bir dakikalık geri sayımla uyku moduna alınır ya da kapatılır. Süre dolmadan bir dakika önce söylenir.</li>
+<li>Başka pencereye geçince okumayı duraklat: işaretliyken (ilk kurulumda işaretlidir) Alt+Sekme ile başka bir pencereye geçtiğinizde okuma duraklar; Dinle'ye döndüğünüzde olduğu yerde bekler, Boşluk ile sürer. İşareti kaldırırsanız siz başka pencerelerde çalışırken okuma sürer. Seçim hemen kaydedilir.</li>
+</ul>
+<p>Okuma alanındaki tuşlar:</p>
+<ul>
+<li>Boşluk ya da Enter: oku, duraklat.</li>
+<li>Sol ve sağ ok: önceki ve sonraki cümle.</li>
+<li>Yukarı ve aşağı ok: önceki ve sonraki paragraf.</li>
+<li>Page Up ve Page Down: önceki ve sonraki sayfa ya da bölüm; sayfası olmayan belgelerde on paragraf.</li>
+<li>Ctrl+Home ve Ctrl+End: belgenin başı ve son cümlesi.</li>
+<li>Ctrl+I: neredesiniz (sayfa ya da bölüm, yüzde kaç, uyku zamanlayıcısına kalan süre).</li>
+<li>Ctrl+Yukarı ok ve Ctrl+Aşağı ok: hızlandır, yavaşlat.</li>
+<li>Ctrl+B: buraya yer imi ekler ya da buradakini kaldırır. B ve Shift+B: sonraki ve önceki yer imi.</li>
+<li>Escape: okurken duraklatır; okumuyorken pencereyi kapatır.</li>
+</ul>
+<p>Okumuyorken bir yere giderseniz yalnızca o cümle okunur. Kaldığınız yer ve yer imleri her belge için hatırlanır: belgeyi yeniden açtığınızda kaldığınız yerden devam etmek isteyip istemediğiniz sorulur. Bu bilgiler eklentinin <code>veri\dinle</code> klasöründe, her belge için küçük bir dosyada durur; belge değişirse kendiliğinden silinir. Panodaki metin için bir şey saklanmaz. Pencereyi kapatınca okuma durur ve kaldığınız yer saklanır.</p>
+
+<h2>Kısayol tuşları</h2>
+<p>NVDA menüsünde Tercihler, Girdi Hareketleri penceresinde NetOkur bölümü vardır. İçindeki komutlar:</p>
+<ul>
+<li>Dosya Gezgini'nde seçili belgeleri Dosya Okur ayarlarıyla MP3 dosyasına okur: Dosya Gezgini'nde bir ya da birkaç belge seçip bu tuşa basınca okuma hemen başlar ve Dosya Okur ilerlemeyle açılır. Ayarlar, Dosya Okur penceresinde en son nasıl bıraktıysanız onlardır; NVDA yeniden başladıysa varsayılan yaptığınız ayarlardır. Yalnızca aynı adda bir MP3 dosyası varsa ya da belgenin okunması yarım kalmışsa soru sorulur. Masaüstünde odaktaki belge okunur.</li>
+<li>Dosya Okur'u açar.</li>
+<li>Dosya Gezgini'nde seçili belgeyi Dinle'de açar.</li>
+<li>Dinle'yi açar.</li>
+<li>NetOkur ayarlarını açar.</li>
+<li>NetOkur sözlüğünü açar.</li></ul>
+<p>Bu komutlara kendiliğinden bir tuş atanmaz; çünkü bir bilgisayarda boş olan tuş, başka bir bilgisayarda NVDA'nın ya da başka bir eklentinin olabilir. Tuş atamak için: Girdi Hareketleri penceresinde NetOkur bölümünü açın, komutu seçin, Ekle düğmesine basın, kullanmak istediğiniz tuşa basın ve Tamam ile kapatın. Tuş başka bir komutta kullanılıyorsa NVDA bunu söyler.</p>
+
+<h2>Sözlük</h2>
+<p>NetOkur alt menüsünden Sözlük'ü seçin. Pencerenin başındaki Kategori kutusunda iki tür liste vardır: Kendi sözlüğüm ve motor sözlüğünün 20 kategorisi. Bir GVZ sesi kuruluysa en sonda GVZ sözlüğünün dört kategorisi de vardır. Her kategorinin adının yanında kaç kayıt olduğu yazar; motor kategorilerinde değiştirdiğiniz, eklediğiniz ve sildiğiniz kayıtların sayısı da eklenir. Listede gezerken NVDA'nın nesne konum bilgisini bildirme ayarı açıksa kaçıncı kayıtta olduğunuz da söylenir.</p>
+<h3>Kendi sözlüğüm</h3>
+<p>Burada bir sözcüğün nasıl okunacağını kendiniz belirlersiniz; örneğin "NVDA" için okunuş olarak "en vi di ey" yazarsınız. Her değişiklik hemen kaydedilir ve bir saniye içinde duyulur.</p>
+<ul>
+<li>Telaffuz sözlüğünü kullan: sözlüğü açar ya da kapatır.</li>
+<li>Ara: yazılışında ya da okunuşunda aradığınız metin geçen kayıtları gösterir.</li>
+<li>Sözlük kayıtları: listede Enter seçili kaydı düzenler, Delete seçili kayıtları siler.</li>
+<li>Ekle, Düzenle, Sil: kayıt eklenirken yazılış, okunuş ve iki seçenek sorulur. Tam kelime seçeneği işaretliyse sözcük başka bir sözcüğün içinde geçtiğinde değiştirilmez. Büyük-küçük harf duyarlı seçeneği işaretliyse yalnızca yazdığınız harflerle birebir aynı olan geçişler değiştirilir.</li>
+<li>Dinle: seçili kaydın yazılışını sözlükle birlikte okur.</li>
+<li>Dışa aktar ve İçe aktar: sözcük listesini bir metin dosyasına kaydeder ya da bir dosyadan alır. NetOkur programından dışa aktarılmış sözlükler de içe aktarılabilir.</li>
+</ul>
+<h3>Motor sözlüğü</h3>
+<p>Ses motorunun kendi Türkçe kurallarıdır: kelime ve kısaltma okunuşları, karakter dönüşümleri, ölçü ve para birimleri, harf okunuşları, internet adları, dosya uzantıları, aylar, Romen rakamları, sayıların okunuşu, çoğul kelimeler, ad listesi, hece istisnaları ve motorun metin ayarları. Her kayıt değiştirildi, eklendi ya da silindi diye gösterilir; değiştirilen kaydın özgün okunuşu da söylenir.</p>
+<ul>
+<li>Ekle, Düzenle, Sil: kaydın her alanı ayrı bir kutuda sorulur. Metin ayarlarında Düzenle ya da Enter ayarı açar ya da kapatır.</li>
+<li>Motorun sayı ve harf ayarları: harfleri ve kısaltmaları kodlarıyla okuma (örneğin b için bursa), internet adreslerinde harfleri kodlarıyla okuma, ondalık kısmın sonundaki sıfırları okuma, yüzler basamağının okunuşu, ondalık ayıracı ve basamak grubu uzunluğu. Açık ya da kapalı olanlar Enter ile değişir, öbürlerinde yeni değer sorulur. Basamak grubu uzunluğu Türkçede 3'tür; değiştirirseniz sayılar yanlış okunur.</li>
+<li>Silinen kayıtları göster: silinen kayıtları da listeler, böylece geri getirebilirsiniz.</li>
+<li>Özgün hâline dön: seçili kayıtları NetOkur'un özgün hâline getirir.</li>
+<li>Tümünü sil ve Listeyi özgün hâline döndür: bütün kategoriyi siler ya da özgün hâline getirir.</li>
+<li>Dışa aktar ve İçe aktar: bütün kategorilerdeki değişikliklerinizi tek bir dosyaya kaydeder ya da bir dosyadan alır. NetOkur programından dışa aktarılmış motor değişiklikleri de içe aktarılabilir.</li>
+</ul>
+<p>Motor sözlüğündeki değişiklikler pencere kapanınca kaydedilir. Ses motoru kurallarını NVDA açılırken bir kez okuduğu için değişiklikler NVDA yeniden başlatıldığında duyulur; pencere kapanırken NVDA'yı hemen yeniden başlatmak isteyip istemediğiniz sorulur. Eklentinin özgün kural dosyalarına dokunulmaz; değiştirdiğiniz listeler <code>veri\kurallar</code> klasörüne yazılır.</p>
+<h3>Motor sözlüğünü geri getirmek</h3>
+<p>Motor sözlüğünde ne yaparsanız yapın, her şeyi geri getirebilirsiniz. Sestek'in özgün kural dosyaları NetOkur motorunun kendi <code>kurallar</code> klasöründe (NVDA kullanıcı ayarları klasöründe <code>NetOkur\motor</code>) hiç değişmeden durur; pencereyi kapatıp NVDA'yı yeniden başlatsanız bile geri getirme yolu açıktır.</p>
+<ul>
+<li>Bir kaydı geri getirmek için: kaydı seçip Özgün hâline dön'e basın. Silinmiş bir kaydı görmek için önce Silinen kayıtları göster'i işaretleyin.</li>
+<li>Bir kategorinin tamamını geri getirmek için: o kategorideyken Listeyi özgün hâline döndür'e basın. Tümünü sil ile boşalttığınız bir kategori de böyle tek seferde geri gelir.</li>
+<li>Bütün kategorileri birden geri getirmek için: NVDA kullanıcı ayarları klasöründeki <code>addons\netokur\veri\kurallar</code> klasörünü silin ve NVDA'yı yeniden başlatın. Motor 20 kategorinin hepsini özgün hâliyle kullanır.</li>
+<li>Hiçbir kategoride değişiklik kalmadığında <code>veri\kurallar</code> klasörü kendiliğinden silinir.</li>
+</ul>
+<p>Kendi sözlüğünüz böyle değildir: orada sildiğiniz kayıtlar hemen ve kalıcı olarak silinir, çünkü kendi sözlüğünüzün özgün bir hâli yoktur. Kendi sözlüğünüzü korumak için Ayarlar penceresinin Yedek sekmesinden tam yedek alın ya da Sözlük penceresinden Dışa aktar'ı kullanın.</p>
+
+<h3>GVZ sözlüğü</h3>
+<p>GVZ seslerinin kendi sözlüğüdür. Kategorileri GVZ: Kelimeler ve yabancı sözcükler, GVZ: Kısaltmalar, GVZ: İşaretler ve GVZ: Duraklamalar'dır. Kayıtlar motor sözlüğündeki gibi eklenir, düzenlenir, silinir ve özgün hâline döndürülür; Dinle seçili kaydı bir GVZ sesiyle okur.</p>
+<p>Değişiklikler hemen kaydedilir ve bütün GVZ seslerinde bir sonraki okumada duyulur; NVDA'yı yeniden başlatmak gerekmez. Seslerin özgün sözlüğüne dokunulmaz; değişiklikleriniz <code>veri\GvzSozluk.txt</code> dosyasına yazılır. Dışa aktar ve İçe aktar bütün GVZ kategorilerindeki değişiklikleri tek bir dosyaya kaydeder ya da bir dosyadan alır; NetOkur programından dışa aktarılmış GVZ sözlük değişiklikleri de içe aktarılabilir.</p>
+
+<h2>Yedekleme</h2>
+<p>En kolay yol Yedek sekmesidir. İsterseniz elle de yedekleyebilirsiniz: ayarlarınız ve sözlüğünüz NVDA kullanıcı ayarları klasöründe <code>addons\netokur\veri</code> klasöründe durur. Bu klasörü kopyalayarak yedekleyebilir, aynı yere geri koyarak geri yükleyebilirsiniz. Eklenti güncellenirken bu klasör kendiliğinden yeni sürüme taşınır.</p>
+
+<h2>Oturum açma ve güvenli ekranlar</h2>
+<p>Oturum açma ve güvenli ekranlarda (örneğin PIN yazma alanında ya da yönetici izni isteyen pencerelerde) NetOkur seslerinin konuşması istenirse, NVDA menüsünde Tercihler, Ayarlar, Genel kategorisinde "Oturum açma ekranında NVDA'yı kullan" seçeneğinin işaretli olması ve "Oturum açma sırasında ve güvenli ekranlarda geçerli konfigürasyonu kullan" düğmesine basılması gerekir. Açılan pencerede eklentilerin de kopyalanmasını onaylayın.</p>
+<p>Ayarlar, sözlük ve eklentiler o anki hâlleriyle kopyalanır. Sonradan bir şeyi değiştirir ya da eklentiyi güncellerseniz, aynı düğmeye yeniden basın. Güvenlik için bu ekranlarda yalnızca ses konuşur; NetOkur menüsü ve pencereleri orada açılmaz.</p>
+
+<h2>Kaldırma</h2>
+<p>Sesleri Ses yöneticisiyle kaldırabilirsiniz. Bu eklentiyi NVDA'nın eklenti mağazasından kaldırdığınızda NetOkur motoru, sesler, ayarlarınız ve sözlüğünüz de silinir; ses yöneticisinin geçici klasöründe kalmış bir indirme varsa o da silinir. Ayarlarınızı ve sözlüğünüzü saklamak istiyorsanız önce Yedek sekmesinden tam yedek alın.</p>
+
+<h2>Geri bildirim</h2>
+<p>Görüş, öneri ve sorunlarınızı saliherogul@gmail.com adresine yazabilirsiniz.</p>
+
+<h2>Lisanslar</h2>
+<p>Bu eklentinin Python kodu GNU Genel Kamu Lisansı sürüm 2 ya da daha yeni bir sürümüyle dağıtılır; lisans metni eklentinin <code>COPYING.txt</code> dosyasındadır, kaynak kodu https://github.com/ersalih51/netokur-nvda-addon adresindedir. NetOkur motoru ve sesler Sestek'e aittir; eklenti paketinde yer almaz, Ses yöneticisi bunları Sestek'in izniyle ayrı olarak indirir. Ayrıntılar eklentinin <code>LISANS.md</code> dosyasındadır.</p>
+<p>PDF dosyalarını okuyan PDFium (Google) eklentiyle gelir; lisansı ve kullandığı kitaplıkların lisansları eklentinin <code>pdf</code> klasöründe, <code>LICENSE.txt</code> dosyasında ve <code>lisanslar</code> klasöründedir.</p>
+
+<h2>Teşekkür</h2>
+<p>NetOkur seslerini ve ses motorunu geliştiren Sestek'e, NetOkur'u geliştirmeme nazikçe izin verdikleri için Sestek yetkililerine içtenlikle teşekkür ederim.</p>
+<p>Hazırlayan: Salih Eroğul</p>
+</body>
+</html>
