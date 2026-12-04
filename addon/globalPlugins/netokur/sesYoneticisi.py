@@ -571,11 +571,15 @@ def _sesi(kimlik):
 	return ayarlar._sesOku(os.path.join(paket[1], "bilgi.ini")) if paket else None
 
 
-def _degisti(motorYenilendi, eklentiKaldirildi, kurulan="", ilkSes=None):
+def _degisti(motorYenilendi, eklentiKaldirildi, kurulan=(), ilkSes=None):
 	"""After voices were installed, moved or removed: NVDA speaks with them at once. kurulan:
-	what was installed, said here instead of in a window of its own; ilkSes: the package id of
-	the first voice installed, which NVDA speaks with when it turns to NetOkur."""
-	on = kurulan + "\n\n" if kurulan else ""
+	the names of what was installed, said in a window at the very end; ilkSes: the package
+	id of the first voice installed, which NVDA speaks with when it turns to NetOkur."""
+	if kurulan:
+		adlar = kurulan[0] if len(kurulan) == 1 else "%s ve %s" % (", ".join(kurulan[:-1]), kurulan[-1])
+		basari = "%s NVDA'nıza başarıyla kuruldu." % adlar
+	else:
+		basari = ""
 	for geri in degisince:
 		try:
 			geri()
@@ -583,6 +587,8 @@ def _degisti(motorYenilendi, eklentiKaldirildi, kurulan="", ilkSes=None):
 			log.error("NetOkur: menü yenilenemedi", exc_info=True)
 	if motorYenilendi and katman._katman is not None:
 		# The old engine is loaded in NVDA; the new one is used from the next start.
+		# The restart is the last step, so the success is said in its question.
+		on = basari + "\n\n" if basari else ""
 		if _sor(gui.mainFrame, on + "NetOkur motorunun yeni sürümü NVDA yeniden başlatılınca kullanılır. NVDA şimdi yeniden başlatılsın mı?"):
 			core.restart()
 		return
@@ -592,19 +598,17 @@ def _degisti(motorYenilendi, eklentiKaldirildi, kurulan="", ilkSes=None):
 		# Loaded again, so the voice list has the new voices.
 		if not synthDriverHandler.setSynth("netokur"):
 			synthDriverHandler.setSynth("auto")
-		if kurulan:
-			ui.message(kurulan)
-	elif ayarlar.sesleriBul():
+	elif kurulan and ayarlar.sesleriBul():
 		ses = _sesi(ilkSes)
-		if _sor(gui.mainFrame, on + "NVDA şimdi %s ile konuşsun mu?" % (ses.ad if ses else "NetOkur")):
+		if _sor(gui.mainFrame, "NVDA şimdi %s ile konuşsun mu?" % (ses.ad if ses else "NetOkur")):
 			if synthDriverHandler.setSynth("netokur") and ses is not None:
 				# Otherwise NVDA takes the voice NetOkur last spoke with.
 				surucu = synthDriverHandler.getSynth()
 				if ses.kod in surucu.availableVoices:
 					surucu.voice = ses.kod
 					surucu.saveSettings()
-	elif kurulan:
-		ui.message(kurulan)
+	if basari:
+		_bilgi(gui.mainFrame, basari)
 	if eklentiKaldirildi:
 		from gui import addonGui
 
@@ -752,11 +756,11 @@ class KurulumPenceresi(wx.Dialog):
 		elif self._iptal.is_set() or not kurulan:
 			_bilgi(gui.mainFrame, metin)
 		else:
-			# All went well: no window to close; it is said with what comes next.
-			wx.CallAfter(_degisti, motorYenilendi, False, metin, self._ilkSes)
+			# All went well: said in one window at the very end, after what comes next.
+			wx.CallAfter(_degisti, motorYenilendi, False, kurulan, self._ilkSes)
 			return
 		if kurulan or motorYenilendi:
-			wx.CallAfter(_degisti, motorYenilendi, False, "", self._ilkSes)
+			wx.CallAfter(_degisti, motorYenilendi, False, (), self._ilkSes)
 
 
 def _yerlestir(s, doldur):

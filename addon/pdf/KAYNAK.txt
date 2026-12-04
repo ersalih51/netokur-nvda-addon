@@ -1,0 +1,1 @@
+﻿PDFium chromium/8179 (Google), Windows x64 derlemesi: https://github.com/bblanchon/pdfium-binaries/releases/tag/chromium%2F8179 (pdfium-win-x64.tgz, 26 Kasim 2026'da indirildi). Lisanslar: LICENSE.txt ve lisanslar klasoru.
